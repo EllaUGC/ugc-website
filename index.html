@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ella Schlange is a Minnesota-based UGC creator making scroll-stopping short-form video for beauty, wellness, fitness, lifestyle, nutrition and fashion brands.">
+<meta property="og:title" content="Ella Schlange · UGC Creator">
+<meta property="og:description" content="Scroll-stopping UGC for beauty, wellness and lifestyle brands.">
+<meta property="og:image" content="cover_snow3.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a312b'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23f2ece5'%3EES%3C/text%3E%3C/svg%3E">
+<title>Ella Schlange UGC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: an editorial UGC portfolio, calm and girly-chic
+   IDEA a minimal fashion-magazine spread that doubles as a creator media kit
+   PICTURE Ella's own photo full-bleed in the hero, her real video in a phone frame
+   COLOUR warm off-white ground, greige bands, espresso ink, soft taupe accent
+   TYPE Playfair Display (with italic accents) + Montserrat
+   LAYOUT hero photo with huge name, nav bar, about split, niches band, video phones, contact footer; stacks on phones */
+:root{color-scheme:light;--bg:#f7f4ef;--band:#e6dfd6;--ink:#2a2420;--soft:#6f645b;--line:#cfc5b9;--accent:#a68d77;--dark:#3a312b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:-.01em}
+em{font-style:italic}
+a{color:inherit}
+.wrap{max-width:none;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;background:#8d8278;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 4%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,36,32,.55) 0%,rgba(42,36,32,.18) 45%,rgba(42,36,32,0) 70%)}
+.hero .in{position:relative;z-index:1;width:100%;max-width:none;margin:0 auto;padding:0 max(5vw,18px);display:flex;flex-direction:column;align-items:flex-start;text-align:left;color:#fff}
+.tag{font-size:13px;margin-bottom:18px;opacity:.9}
+.hero h1{font-size:clamp(56px,8.5vw,112px);line-height:.95}
+.hero p{font-size:clamp(16px,2vw,20px);margin:18px 0 26px}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border:1px solid #fff;transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:transparent;color:#fff;outline:none}
+.btn.dk{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.dk:hover,.btn.dk:focus-visible{background:transparent;color:var(--ink)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;padding:14px max(5vw,18px)}
+nav a{text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.02em;padding:6px 0}
+nav a:hover{color:var(--accent)}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about h2{font-size:clamp(44px,6vw,72px)}
+.sub{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;color:var(--soft);margin:8px 0 22px}
+.about p{max-width:60ch;margin:0 0 14px}
+.pill{display:inline-block;margin-top:14px;padding:8px 18px;border:1.5px solid var(--ink);border-radius:999px;font-size:13px;font-weight:600}
+.about figure{margin:0;aspect-ratio:4/5;overflow:hidden}
+.about figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+/* niches */
+.niche{background:var(--band);text-align:center}
+.niche h2{font-size:clamp(34px,4.6vw,54px)}
+.niche h2 b{font-weight:600}
+.grid5{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:44px}
+.grid5 div{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.grid5 svg{width:44px;height:44px;stroke:var(--ink);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.why.solo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.why.solo p{margin-top:6px}
+@media(max-width:700px){.why.solo{grid-template-columns:minmax(0,1fr);gap:8px}}
+.why figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--dark)}
+.why figure img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.why h2{font-size:clamp(44px,6.4vw,84px);font-style:italic}
+.why p{font-size:18px;max-width:46ch;color:var(--soft);margin-top:20px}
+.why ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
+.why li{padding-left:22px;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1.5px;background:var(--accent)}
+/* videos */
+.vids{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.vids h2{font-size:clamp(48px,7vw,92px)}
+.vids p{max-width:44ch;margin-top:20px}
+.phones{display:flex;gap:clamp(12px,2vw,22px);justify-content:center}
+.ph{flex:0 1 220px;border:9px solid #1e1a17;border-radius:30px;overflow:hidden;aspect-ratio:9/18;position:relative;background:#1e1a17;box-shadow:0 18px 30px -18px rgba(0,0,0,.45)}
+.ph::before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:34%;height:14px;border-radius:10px;background:#1e1a17;z-index:2}
+.ph video,.ph img{width:100%;height:100%;object-fit:cover}
+.ph:nth-child(2){margin-top:48px}
+.cap{display:block;text-align:center;font-size:13px;font-weight:600;margin-top:12px}
+.col{display:flex;flex-direction:column;align-items:center;flex:0 1 220px}
+.col .ph{flex:none;width:100%}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+.ph video{cursor:pointer}
+.snd{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;width:62px;height:62px;border-radius:50%;border:0;background:rgba(247,244,239,.9);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:background .2s,transform .2s}
+.snd:hover,.snd:focus-visible{background:#fff;transform:translate(-50%,-50%) scale(1.06);outline:2px solid var(--ink);outline-offset:2px}
+.snd svg{width:24px;height:24px;fill:currentColor}
+.snd .on{display:none}
+.snd[aria-pressed="true"]{left:auto;top:auto;right:10px;bottom:10px;transform:none;width:36px;height:36px;background:rgba(30,26,23,.6);color:#fff;box-shadow:none}
+.snd[aria-pressed="true"]:hover,.snd[aria-pressed="true"]:focus-visible{transform:none;background:rgba(30,26,23,.85);outline-color:#fff}
+.snd[aria-pressed="true"] svg{width:14px;height:14px}
+.snd[aria-pressed="true"] .on{display:block}.snd[aria-pressed="true"] .off{display:none}
+/* lifestyle */
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:end}
+.life h2{font-size:clamp(40px,5vw,64px)}
+.ltxt p{color:var(--soft);margin-top:18px;max-width:34ch}
+.lgrid figure{margin:0;aspect-ratio:3/4;overflow:hidden}
+.lgrid img{width:100%;height:100%;object-fit:cover}
+.lgrid figure:last-child{margin-bottom:48px}
+/* coffee section */
+.cafe .chead{text-align:center;max-width:58ch;margin:0 auto}
+.cafe .kick{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.cafe h2{font-size:clamp(40px,5.4vw,68px)}
+.cafe .chead p{color:var(--soft);margin:16px auto 0;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.chips span{padding:7px 14px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;font-weight:600;background:#fff8}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.6vw,18px);align-items:start;margin:40px auto 0;max-width:860px}
+.cgrid .cimg{border-radius:12px}
+.cgrid figcaption{font-size:16px;margin-top:10px}
+.cgrid figcaption span{font-size:12px}
+@media(max-width:700px){.cgrid figcaption{font-size:12px;margin-top:6px}.cgrid figcaption span{display:none}.cgrid .cimg{border-radius:8px}}
+.cgrid figure{margin:0}
+.cimg{aspect-ratio:9/16;overflow:hidden;border-radius:16px;box-shadow:0 22px 40px -26px rgba(42,36,32,.55)}
+.cimg img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.cgrid figure:hover img{transform:scale(1.04)}
+.cgrid figcaption{margin-top:14px;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:20px}
+.cgrid figcaption span{display:block;font-family:Montserrat,sans-serif;font-style:normal;font-size:13px;color:var(--soft);margin-top:2px}
+
+@media(prefers-reduced-motion:reduce){.cimg img{transition:none}}
+/* types */
+.types{background:var(--band)}
+.types h2{font-size:clamp(34px,4.6vw,54px);text-align:center}
+.tlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:40px}
+.tlist div{border-top:1px solid var(--line);padding:18px 0}
+.tlist h3{font-size:22px;margin-bottom:6px}
+.tlist p{margin:0;font-size:15px;color:var(--soft)}
+/* contact */
+.contact{background:var(--dark);color:#f2ece5;text-align:center}
+.contact h2{font-size:clamp(48px,7vw,88px)}
+.contact .sub{color:#cfc3b6}
+.clist{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 44px;margin:30px 0 34px;font-size:15px}
+.clist span b{display:block;font-size:13px;color:#cfc3b6;font-weight:500}
+.contact .btn{background:#f2ece5;color:var(--dark);border-color:#f2ece5}
+.contact .btn:hover{background:transparent;color:#f2ece5}
+/* more videos */
+.more{background:var(--band)}
+.more .head{text-align:center;max-width:52ch;margin:0 auto}
+.more h2{font-size:clamp(40px,5.4vw,68px)}
+.more .head p{color:var(--soft);margin-top:16px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,32px);margin-top:48px}
+.vgrid figure{margin:0}
+.vt{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--bg);border:1px solid var(--line);position:relative;display:grid;place-items:center}
+.vt video{width:100%;height:100%;object-fit:cover;cursor:pointer}
+.vt .ph-empty{display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--soft);font-size:13px}
+.vt .ph-empty svg{width:46px;height:46px;stroke:var(--accent);fill:none;stroke-width:1.4}
+.vgrid figcaption{margin-top:12px;font-size:14px;font-weight:600;text-align:center}
+.vgrid figcaption span{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+@media(max-width:700px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vgrid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vgrid.five{grid-template-columns:repeat(5,minmax(0,1fr));max-width:none}
+@media(max-width:1000px){.vgrid.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.vgrid.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.vgrid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vgrid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px;margin-left:auto;margin-right:auto}
+/* photos */
+.photos .head{text-align:center;max-width:52ch;margin:0 auto}
+.photos h2{font-size:clamp(40px,5.4vw,68px)}
+.photos .head p{color:var(--soft);margin-top:16px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.6vw,32px);max-width:820px;margin:48px auto 0}
+.pgrid figure{margin:0}
+.pgrid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.pgrid figcaption{margin-top:12px;font-size:14px;font-weight:600;text-align:center}
+.vgrid.six{display:flex;flex-wrap:wrap;justify-content:center;max-width:none;--g:clamp(16px,2.6vw,32px)}
+.vgrid.six figure{flex:0 0 calc((100% - 4*var(--g))/5)}
+@media(max-width:1100px){.vgrid.six figure{flex-basis:calc((100% - 2*var(--g))/3)}}
+@media(max-width:700px){.vgrid.six figure{flex-basis:calc((100% - var(--g))/2)}}
+.lgrid.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.lgrid.three .ltxt{grid-column:1/-1;text-align:center;margin:0 auto 8px}
+.lgrid.three .ltxt p{margin-left:auto;margin-right:auto;max-width:52ch}
+.lgrid.three figure:last-child{margin-bottom:0}
+.lgrid.three figure{aspect-ratio:9/16}
+.lgrid.three figure:nth-child(3){margin-top:36px}
+@media(max-width:700px){.lgrid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.lgrid.three figure:nth-child(3){margin-top:18px}}
+.grid5 .nimg{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid var(--bg);box-shadow:0 0 0 1px var(--line)}
+.real .rhead{text-align:center;max-width:58ch;margin:0 auto}
+.real h2{font-size:clamp(40px,5.4vw,68px)}
+.real .rhead p{color:var(--soft);margin-top:16px}
+.rcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:44px;counter-reset:r}
+.rcols div{border-top:1px solid var(--ink);padding-top:18px;counter-increment:r}
+.rcols div::before{content:"0" counter(r);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:34px;color:var(--accent);margin-bottom:8px}
+.rcols h3{font-size:22px;margin-bottom:6px}
+.rcols p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:700px){.rcols{grid-template-columns:minmax(0,1fr)}}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:48px}
+.pk div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column}
+.pk div.hi{background:var(--dark);color:#f2ece5;border-color:var(--dark)}
+.pk small{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.pk h3{font-size:28px;margin:8px 0 12px}
+.pk ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:6px;font-size:14px}
+.pk li{padding-left:18px;position:relative}
+.pk li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:1.5px;background:var(--accent)}
+.pk .best{opacity:.85}
+/* process */
+.process h2{font-size:clamp(40px,5.4vw,68px);text-align:center}
+.process .lead{text-align:center;color:var(--soft);margin:14px auto 0;max-width:48ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:48px;counter-reset:s}
+.steps div{border-top:1px solid var(--ink);padding-top:18px;counter-increment:s}
+.steps div::before{content:"0" counter(s);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:34px;color:var(--accent);margin-bottom:8px}
+.steps h3{font-size:22px;margin-bottom:6px}
+.steps p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.pk{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--dark);color:#a99c8f;text-align:center;font-size:13px;padding:0 18px 28px}
+.hero{background:linear-gradient(180deg,#b5aa94 0%,#a99d87 60%,#9c907a 100%)}
+@media(min-width:701px){.hero img{left:auto;right:0;width:66%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}}
+@media(max-width:860px){.grid5{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}.tlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ltxt{grid-column:1/-1}.lgrid figure:last-child{margin-bottom:0}.about,.why,.vids{grid-template-columns:minmax(0,1fr)}.why figure{order:2;aspect-ratio:4/5}.hero{display:block;min-height:0;background:#8c8070}.hero::after{display:none}.hero img{position:relative;height:66svh;object-position:45% 25%}.hero .in{align-items:center;text-align:center;padding:26px 18px 32px}.hero h1{font-size:clamp(48px,15vw,72px)}.hero p{margin:12px 0 20px}.ph:nth-child(2){margin-top:0}.tlist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.grid5{grid-template-columns:repeat(3,minmax(0,1fr))}.phones .col:nth-child(3){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="cover_snow3.jpg" alt="Ella Schlange in a trench coat and cream sweater on a snowy day">
+  <div class="in">
+    <span class="tag">UGC portfolio</span>
+    <h1>Ella<br>Schlange</h1>
+    <p>Scroll-stopping Gen Z UGC for beauty, wellness &amp; lifestyle brands</p>
+    <a class="btn" href="#contact">Work with me</a>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#about">About</a><a href="#create">What I create</a><a href="#work">Portfolio</a><a href="#more">More content</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a>
+</div></nav>
+
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2>About me</h2>
+    <div class="sub">Ella Schlange · Minnesota</div>
+    <p>Hi, I'm Ella! I'm a Gen Z, Minnesota-based UGC creator who loves Jesus, healthy living, and making everyday routines feel beautiful. I create authentic, relatable content around beauty, wellness, fitness, lifestyle, nutrition, and fashion.</p>
+    <p>With a background in sales and med spa client care, I know what makes people trust a product, and how to show it in a way that feels real, not scripted. Brands can count on clear communication, on-time delivery, and content with good lighting, clean audio, and strong hooks in the first few seconds.</p>
+    <p>I've also modeled for Target, so I'm comfortable in front of the camera and know how to make a product look its best.</p>
+    <span class="pill">Gen Z UGC creator</span> <span class="pill">Model · Target</span>
+  </div>
+  <figure><img src="about_phone2.jpg" alt="Ella at a cafe table holding up her phone, surrounded by her filming setup: ring light, phone tripod, camera, microphone and her UGC portfolio open on her laptop" style="object-position:50% 50%"></figure>
+</div></section>
+
+<section class="band niche" id="create"><div class="wrap">
+  <h2><b>Beauty</b>, <em>wellness</em> &amp; everyday <em>style</em></h2>
+  <div class="grid5">
+    <div><img class="nimg" src="niche_beauty_wide.jpg" alt="">Beauty</div>
+    <div><img class="nimg" src="niche_wellness_palm.jpg" alt="">Wellness</div>
+    <div><img class="nimg" src="niche_fitness_body.jpg" alt="">Fitness</div>
+    <div><img class="nimg" src="niche_lifestyle_wide.jpg" alt="">Lifestyle</div>
+    <div><img class="nimg" src="niche_nutrition_center.jpg" alt="">Nutrition</div>
+    <div><img class="nimg" src="niche_fashion_hat.jpg" alt="">Fashion</div>
+  </div>
+</div></section>
+
+<section class="band real"><div class="wrap">
+  <div class="rhead">
+    <h2>Real people <em>sell better</em></h2>
+    <p>Shoppers trust content from real people more than polished ads. I make content that feels like a friend's recommendation, so your audience stops scrolling, trusts the product, and buys.</p>
+  </div>
+  <div class="rcols">
+    <div><h3>Natural &amp; relatable</h3><p>A real-life style that fits right into the feed, never scripted or stiff.</p></div>
+    <div><h3>Scroll-stopping hooks</h3><p>Openers written for the first three seconds, where every ad is won or lost.</p></div>
+    <div><h3>Ready to post</h3><p>Vertical 9:16 video, edited and ready for TikTok, Reels and paid ads.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap vids">
+  <div>
+    <h2>Product <em>videos</em></h2>
+    <p>Short-form vertical videos made to stop the scroll: honest reviews, B-roll ads, unboxings, how-tos and everyday routines.</p>
+    <a class="btn dk" href="#contact" style="margin-top:24px">Work with me</a>
+    <div class="note">Sample content filmed by me to show my style. Press play to watch with sound.</div>
+  </div>
+  <div class="phones">
+    <div class="col"><div class="ph"><video src="zyn-electrolytes.mp4" poster="zyn-electrolytes-cover.jpg" preload="metadata" playsinline aria-label="Ella's B-roll ad for ZYN Turmeric Electrolyte Drink Mix, with voiceover"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><span class="cap">Wellness · B-roll ad</span></div>
+    <div class="col"><div class="ph"><video src="medicube-stick-vo.mp4" poster="medicube-cover-glow.jpg" preload="metadata" playsinline aria-label="Ella's honest review of the Medicube PDRN balm stick"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><span class="cap">Beauty · honest review</span></div>
+    <div class="col"><div class="ph"><video src="starbucks-cold-brew-hook.mp4" poster="starbucks-cold-brew-poster.jpg" preload="metadata" playsinline aria-label="Ella making an iced coffee at home with Starbucks cold brew, with voiceover"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><span class="cap">Lifestyle · coffee at home</span></div>
+  </div>
+</div></section>
+
+<section class="band more" id="more"><div class="wrap">
+  <div class="head">
+    <h2>More <em>content</em></h2>
+    <p>A closer look at the different styles I film, from beauty and fitness to everyday life.</p>
+  </div>
+  <div class="vgrid six">
+    <figure><div class="vt"><video src="mini-mic.mp4" poster="mini-mic-poster.jpg" preload="metadata" playsinline aria-label="Ella's mini microphone before-and-after video filmed in a coffee shop"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Mini mic before &amp; after<span>Tech · problem/solution</span></figcaption></figure>
+    <figure><div class="vt"><video src="holiday-season.mp4" data-vo="holiday-season-vo8.mp3" poster="holiday-cover2.jpg" preload="metadata" playsinline aria-label="Ella's holiday must-haves video: a gingerbread cottage kit, a holiday drink, ornaments, cozy decor and hosting a holiday dinner"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Holiday must-haves<span>Lifestyle · product roundup</span></figcaption></figure>
+    <figure><div class="vt"><video src="oldnavy-mockneck-hook.mp4" poster="oldnavy-mockneck-poster.jpg" preload="metadata" playsinline aria-label="Ella's Old Navy mock neck sweater unboxing and try-on video, with voiceover"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Old Navy mock neck<span>Fashion · unboxing &amp; try-on</span></figcaption></figure>
+    <figure><div class="vt"><video src="bracelet-unboxing-v2.mp4" poster="bracelet-unboxing-v2-poster.jpg" preload="metadata" playsinline aria-label="Ella's tennis bracelet unboxing and try-on video"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Bracelet stack<span>Fashion · jewelry unboxing</span></figcaption></figure>
+    <figure><div class="vt"><video src="skincare-finds-vo.mp4" poster="skincare-finds-poster.jpg" preload="metadata" playsinline aria-label="Ella's favorite skincare finds video, with voiceover"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Skincare favorites<span>Beauty · top picks</span></figcaption></figure>
+    <figure><div class="vt"><video src="workout-pants-vo2.mp4" poster="workout-pants-poster.jpg" preload="metadata" playsinline aria-label="Ella's workout pants try-on video in two colors, with voiceover"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Workout pants try-on<span>Fitness · fashion</span></figcaption></figure>
+    <figure><div class="vt"><video src="nurse-mockneck-clean.mp4" poster="nurse-mockneck-cover2.jpg" preload="metadata" playsinline aria-label="Ella's try-on video for a navy Nurse mock neck sweatshirt"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Nurse mock neck<span>Fashion · try-on</span></figcaption></figure>
+    <figure><div class="vt"><video src="holiday-gift-guide-clean.mp4" poster="holiday-gift-guide-poster.jpg" preload="metadata" playsinline aria-label="Ella's holiday gift shopping video at Patina with gift ideas"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>Holiday gift guide<span>Lifestyle · gift ideas</span></figcaption></figure>
+    <figure><div class="vt"><video src="the-invitation-friendsgiving.mp4" data-vo="the-invitation-vo4.mp3" poster="the-invitation-friendsgiving-poster.jpg" preload="metadata" playsinline aria-label="Ella's recap of The Invitation, an all-girls Christian Friendsgiving in Minneapolis"></video><button class="snd" type="button" aria-pressed="false" aria-label="Play with sound"></button></div><figcaption>The Invitation<span>Lifestyle · event recap</span></figcaption></figure>
+    <!-- coming soon: Day in my life (Wellness · lifestyle) -->
+  </div>
+</div></section>
+
+<section class="band types" id="services"><div class="wrap">
+  <h2>What I <em>offer</em></h2>
+  <div class="tlist">
+    <div><h3>Testimonial videos</h3><p>Honest, on-camera reviews of why I love your product.</p></div>
+    <div><h3>Unboxings</h3><p>First-impression moments that build excitement.</p></div>
+    <div><h3>How-tos &amp; tutorials</h3><p>Show your product in action, step by step.</p></div>
+    <div><h3>GRWM &amp; day in my life</h3><p>Your product woven naturally into my routine.</p></div>
+    <div><h3>B-roll &amp; voiceover ads</h3><p>Aesthetic product shots with a voiceover, made to run as ads.</p></div>
+    <div><h3>Trending-sound content</h3><p>Timely edits built around what's trending now.</p></div>
+  </div>
+  <div class="pk">
+    <div><small>Try me out</small><h3>Single video</h3><ul><li>1 UGC video, 15–45 sec</li><li>2 hook options</li><li>Concept &amp; script included</li><li>1 round of revisions</li><li>Delivered in 7–10 days</li></ul></div>
+    <div class="hi"><small>Most popular</small><h3>Starter bundle</h3><ul><li>3 UGC videos</li><li>2 hook options per video</li><li>Mix of formats (testimonial, demo, unboxing)</li><li>1 round of revisions per video</li><li>Best value per video</li></ul></div>
+    <div><small>Ongoing content</small><h3>Content pack</h3><ul><li>5 UGC videos</li><li>3 hook options per video</li><li>Different angles to test in your ads</li><li>B-roll clips included</li><li>Priority turnaround</li></ul></div>
+  </div>
+  <p class="note" style="text-align:center;margin-top:24px"><b>Intro rates for my first brand partners.</b> Reach out for pricing.<br>Add-ons: extra hooks, raw footage, rush delivery, paid ad usage rights (30, 60 or 90 days) and whitelisting. Every package can be tailored to your brand.</p>
+</div></section>
+
+<section class="band process" id="process"><div class="wrap">
+  <h2>How it <em>works</em></h2>
+  <p class="lead">Simple, clear and on time, from your first message to final delivery.</p>
+  <div class="steps">
+    <div><h3>Brief</h3><p>You share your product, goals and any must-say points.</p></div>
+    <div><h3>Concept &amp; script</h3><p>I send hook ideas and a short script for your approval.</p></div>
+    <div><h3>Filming</h3><p>I film in natural light with clean audio, styled to fit your brand.</p></div>
+    <div><h3>Delivery</h3><p>Edited videos delivered within 7–10 days, ready to post or run as ads.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:44px"><a class="btn dk" href="#contact">Start a project</a></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Get in <em>touch</em></h2>
+  <div class="sub">Let's create something together.</div>
+  <div class="clist">
+    <span><b>Email</b><a href="mailto:ellaschlange.ugc@gmail.com">ellaschlange.ugc@gmail.com</a></span>
+    <span><b>TikTok</b>Wellness with Intention</span>
+    <span><b>Based in</b>Minnesota, USA</span>
+    <span><b>Open to</b>Beauty, wellness, fitness, lifestyle, nutrition &amp; fashion brands</span>
+  </div>
+  <a class="btn" href="mailto:ellaschlange.ugc@gmail.com?subject=UGC%20collaboration">Email me</a>
+</div></section>
+<footer>© 2026 Ella Schlange · UGC Creator</footer>
+<script>
+var btns=document.querySelectorAll('.snd');
+function setBtn(b,playing){b.setAttribute('aria-pressed',playing?'true':'false');b.setAttribute('aria-label',playing?'Pause video':'Play video with sound');}
+btns.forEach(function(b){
+  var v=b.parentNode.querySelector('video');
+  b.innerHTML='<svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
+  setBtn(b,false);
+  var a=null;
+  if(v.dataset.vo){
+    a=new Audio(v.dataset.vo);a.preload='auto';v.loop=true;
+    v.addEventListener('play',function(){var p=a.play();if(p&&p.catch)p.catch(function(){});});
+    v.addEventListener('pause',function(){a.pause();});
+    a.addEventListener('ended',function(){v.pause();v.currentTime=0;a.currentTime=0;});
+  }
+  function toggle(){
+    if(v.paused){
+      btns.forEach(function(o){var ov=o.parentNode.querySelector('video');if(ov!==v&&!ov.paused){ov.pause();}});
+      v.muted=!!v.dataset.vo;
+      var p=v.play();if(p&&p.catch)p.catch(function(){});
+    }else{v.pause();}
+  }
+  b.addEventListener('click',toggle);
+  v.addEventListener('click',toggle);
+  v.addEventListener('play',function(){setBtn(b,true);});
+  v.addEventListener('pause',function(){setBtn(b,false);});
+  v.addEventListener('ended',function(){v.currentTime=0;setBtn(b,false);});
+});
+</script>
+
+</body>
+</html>
