@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Work with Ella Schlange, Gen Z UGC creator. Tell me about your brand and I'll get back to you within 48 hours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a312b'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23f2ece5'%3EES%3C/text%3E%3C/svg%3E">
+<title>Work with me · Ella Schlange UGC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f4ef;--band:#e6dfd6;--ink:#2a2420;--soft:#6f645b;--line:#cfc5b9;--accent:#a68d77;--dark:#3a312b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;margin:0;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px max(5vw,18px);border-bottom:1px solid var(--line)}
+.top .logo{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;text-decoration:none}
+.top a.back{font-size:13px;font-weight:600;text-decoration:none}
+.top a.back:hover{color:var(--accent)}
+.page{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:calc(100svh - 61px)}
+/* left */
+.side{background:var(--dark);color:#f2ece5;padding:clamp(36px,5vw,72px) max(5vw,18px);display:flex;flex-direction:column;gap:28px}
+.side figure{margin:0;aspect-ratio:4/5;max-width:360px;overflow:hidden;border-radius:16px}
+.side img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.kick{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cfb9a4}
+.side h1{font-size:clamp(46px,5.6vw,76px);margin-top:10px}
+.side h1 em{font-style:italic}
+.side p{color:#d9cec3;max-width:40ch;margin:16px 0 0}
+.next{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:n;max-width:40ch}
+.next li{display:grid;grid-template-columns:34px 1fr;gap:6px;font-size:14.5px;color:#d9cec3;counter-increment:n}
+.next li::before{content:"0" counter(n);font-family:"Playfair Display",serif;font-style:italic;font-size:22px;color:#cfb9a4;line-height:1.1}
+.next b{color:#f2ece5;font-weight:600}
+/* form */
+.formwrap{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.formwrap h2{font-size:clamp(32px,3.6vw,44px)}
+.formwrap .lead{color:var(--soft);margin:10px 0 30px;max-width:52ch}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 20px;max-width:720px}
+.f{display:flex;flex-direction:column;gap:7px}
+.f.full{grid-column:1/-1}
+label,legend{font-size:13px;font-weight:600;letter-spacing:.02em}
+label span,legend span{font-weight:400;color:var(--soft)}
+input,select,textarea{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:130px;resize:vertical}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236f645b' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:12px;padding-right:38px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(166,141,119,.22)}
+fieldset{border:0;padding:0;margin:0;grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.chips label{font-weight:500;font-size:13.5px;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label span{display:inline-block;padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+.chips input:checked + span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+.hp{position:absolute;left:-9999px}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:6px}
+button{font:inherit;font-weight:500;font-size:15px;padding:13px 32px;border-radius:999px;background:var(--ink);color:#fff;border:1px solid var(--ink);cursor:pointer;transition:background .2s,color .2s}
+button:hover,button:focus-visible{background:transparent;color:var(--ink);outline:none}
+.send small{color:var(--soft);font-size:13px}
+.send small a{font-weight:600}
+@media(max-width:860px){.page{grid-template-columns:minmax(0,1fr)}.side figure{max-width:none;aspect-ratio:16/10}.side img{object-position:50% 40%}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="/">Ella Schlange</a>
+  <a class="back" href="/">← Back to portfolio</a>
+</header>
+
+<main class="page">
+  <aside class="side">
+    <div>
+      <span class="kick">Work with me</span>
+      <h1>Let's create <em>together</em></h1>
+      <p>Tell me a little about your brand and what you're looking for. I'll get back to you within 48 hours with ideas and pricing.</p>
+    </div>
+    <figure><img src="about_phone2.jpg" alt="Ella at a cafe table holding up her phone, with her ring light, camera and microphone set up to film"></figure>
+    <ol class="next">
+      <li><div><b>You send the form.</b> It comes straight to my inbox.</div></li>
+      <li><div><b>I reply within 48 hours</b> with hook ideas and a quote.</div></li>
+      <li><div><b>We lock in the brief</b> and I start filming.</div></li>
+    </ol>
+  </aside>
+
+  <section class="formwrap" aria-labelledby="fh">
+    <h2 id="fh">Tell me about your brand</h2>
+    <p class="lead">The more you share, the better I can tailor ideas to your product.</p>
+
+    <form name="work-with-me" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="work-with-me">
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="subject" value="New UGC inquiry from your website">
+
+      <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="brand">Brand / company</label><input id="brand" name="brand" autocomplete="organization" required></div>
+      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="site">Website or Instagram/TikTok <span>(optional)</span></label><input id="site" name="website" placeholder="@yourbrand"></div>
+      <div class="f full"><label for="product">What product would I be featuring?</label><input id="product" name="product" required></div>
+
+      <fieldset>
+        <legend>What kind of content? <span>(pick any)</span></legend>
+        <div class="chips">
+          <label><input type="checkbox" name="content[]" value="Testimonial"><span>Testimonial</span></label>
+          <label><input type="checkbox" name="content[]" value="Unboxing"><span>Unboxing</span></label>
+          <label><input type="checkbox" name="content[]" value="How-to / tutorial"><span>How-to / tutorial</span></label>
+          <label><input type="checkbox" name="content[]" value="GRWM / day in my life"><span>GRWM / day in my life</span></label>
+          <label><input type="checkbox" name="content[]" value="B-roll + voiceover ad"><span>B-roll + voiceover ad</span></label>
+          <label><input type="checkbox" name="content[]" value="Trending sound"><span>Trending sound</span></label>
+          <label><input type="checkbox" name="content[]" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+
+      <div class="f"><label for="pkg">Package</label>
+        <select id="pkg" name="package">
+          <option>Not sure yet</option>
+          <option>Single video</option>
+          <option>Starter bundle (3 videos)</option>
+          <option>Content pack (5 videos)</option>
+          <option>Something custom</option>
+        </select>
+      </div>
+      <div class="f"><label for="when">When do you need it?</label>
+        <select id="when" name="timeline">
+          <option>Flexible</option>
+          <option>Within 2 weeks</option>
+          <option>This month</option>
+          <option>Next month or later</option>
+        </select>
+      </div>
+      <div class="f full"><label for="usage">Will you run it as a paid ad?</label>
+        <select id="usage" name="ad_usage">
+          <option>Not sure yet</option>
+          <option>Organic posting only</option>
+          <option>Yes, as paid ads</option>
+        </select>
+      </div>
+      <div class="f full"><label for="msg">Anything else? <span>(goals, budget, must-say points)</span></label><textarea id="msg" name="message"></textarea></div>
+
+      <div class="send">
+        <button type="submit">Send inquiry</button>
+        <small>Prefer email? <a href="mailto:ellaschlange.ugc@gmail.com">ellaschlange.ugc@gmail.com</a></small>
+      </div>
+    </form>
+  </section>
+</main>
+
+</body>
+</html>
