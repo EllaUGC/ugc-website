@@ -187,6 +187,18 @@ nav a:hover{color:var(--accent)}
 .rcols h3{font-size:22px;margin-bottom:6px}
 .rcols p{margin:0;font-size:15px;color:var(--soft)}
 @media(max-width:700px){.rcols{grid-template-columns:minmax(0,1fr)}}
+/* why work with me */
+.whyme{background:var(--band)}
+.whyme .whead{text-align:center;margin:0 auto}
+.whyme h2{font-size:clamp(40px,5.4vw,68px)}
+.whyme .whead p{color:var(--soft);margin:16px auto 0;max-width:58ch}
+.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:44px}
+.wgrid div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.wgrid small{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.wgrid h3{font-size:24px;margin-bottom:10px}
+.wgrid p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:960px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wgrid{grid-template-columns:minmax(0,1fr)}}
 /* packages */
 .pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:48px}
 .pk div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column}
@@ -229,7 +241,7 @@ footer{background:var(--dark);color:#a99c8f;text-align:center;font-size:13px;pad
 </header>
 
 <nav aria-label="Sections"><div class="wrap">
-  <a href="#about">About</a><a href="#create">What I create</a><a href="#work">Portfolio</a><a href="#more">More content</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="work-with-me.html">Work with me</a>
+  <a href="#about">About</a><a href="#create">What I create</a><a href="#why">Why me</a><a href="#work">Portfolio</a><a href="#more">More content</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="work-with-me.html">Work with me</a>
 </div></nav>
 
 <section class="band" id="about"><div class="wrap about">
@@ -265,6 +277,19 @@ footer{background:var(--dark);color:#a99c8f;text-align:center;font-size:13px;pad
     <div><h3>Natural &amp; relatable</h3><p>A real-life style that fits right into the feed, never scripted or stiff.</p></div>
     <div><h3>Scroll-stopping hooks</h3><p>Openers written for the first three seconds, where every ad is won or lost.</p></div>
     <div><h3>Ready to post</h3><p>Vertical 9:16 video, edited and ready for TikTok, Reels and paid ads.</p></div>
+  </div>
+</div></section>
+
+<section class="band whyme" id="why"><div class="wrap">
+  <div class="whead">
+    <h2>Why brands <em>work with me</em></h2>
+    <p>I don't just film pretty videos. I bring real-world experience in selling, client care and being on camera.</p>
+  </div>
+  <div class="wgrid">
+    <div><small>Sales</small><h3>I know what makes people buy</h3><p>A background in sales means my content is built to convert, not just to look good.</p></div>
+    <div><small>Med spa</small><h3>I know skincare clients</h3><p>Working the front desk at a med spa taught me the questions real customers ask and what earns their trust.</p></div>
+    <div><small>Modeling</small><h3>Comfortable on camera</h3><p>I've modeled for Target, so I know how to make a product look its best.</p></div>
+    <div><small>Health &amp; wellness</small><h3>Nursing coursework</h3><p>I studied nursing, so I talk about health and wellness products with care and accuracy.</p></div>
   </div>
 </div></section>
 
